@@ -356,7 +356,7 @@ DeclareGlobalFunction("BLUEPRINT_MATS");
 # semigroups of size 8 into the global variable <Ref Var="3NIL_DATA"/>.
 # The data to be read is determined by <A>diag</A>. (All information for
 # multiplication tables of which <A>diag</A> is the part of the diagonal
-# belonging to the non zero rows and columns.) Is is assumed that
+# belonging to the non zero rows and columns.) It is assumed that
 # <A>diag</A> is an element in the component <C>3nildiags</C> of the
 # record <Ref Var="MOREDATA2TO8"/>
 # </Description>
@@ -392,7 +392,7 @@ DeclareGlobalFunction("READ_MOREDATA2TO8");
 # Filt="IsSmallSemigroup"/> where <A>table</A> is not a  table in the library
 # this may cause problems and there is no reason to do it! <P/>
 #
-# If you want to create semigroups from multiplication table, then use either
+# If you want to create semigroups from a multiplication table, then use either
 # <Ref Func="SemigroupByMultiplicationTableNC"/> if you know the table is
 # associative, or <Ref Func="MagmaByMultiplicationTable" BookName="ref"/> if
 # you do not know.

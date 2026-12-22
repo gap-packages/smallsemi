@@ -80,7 +80,7 @@ DeclareGlobalFunction("NilpotentSemigroupsCoclass1");
 # <ManSection>
 # <Func Name="NilpotentSemigroupsCoclass2" Arg="n"/>
 # <Description>
-# returns for a positive integer <A>n</A> a list of nilpotent semigroups o
+# returns for a positive integer <A>n</A> a list of nilpotent semigroups of
 # coclass 2 up to (anti-)isomorphism as finitely presented semigroups.
 # <Example><![CDATA[
 # gap> NilpotentSemigroupsCoclass2(3);

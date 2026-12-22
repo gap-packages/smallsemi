@@ -111,7 +111,7 @@ semigroup. Then
     </Item>
 </List>
 
-    The <Package>MONOID</Package> package was used to determined which
+    The <Package>MONOID</Package> package was used to determine which
     semigroups in the library satisfy the properties above. All of the
     resulting information is stored in the library.
 
@@ -158,7 +158,7 @@ semigroup. Then
     degree <M>d</M> the coclass is defined as <M>n-d</M>. In <Cite Key="Dis14"/>
     lists up to (anti-)isomorphism are provided for nilpotent semigroups of coclass
     0, 1, and 2. The semigroups in the lists are given by finite presentations. In
-    this section we describe a function that allows to access such lists in &GAP;.
+    this section we describe a function that allows one to access such lists in &GAP;.
     <P/> A further invariant of a nilpotent semigroup <M>S</M> is the size of its
     unique minimal generating set <M>S\backslash S^2</M>. The possible sizes for a
     particular coclass are restricted. Monogenic nilpotent semigroups are precisely
@@ -231,7 +231,7 @@ semigroup. Then
         the even arguments <C>arg[2i]</C>, if present, should be a function
     </Item>
     <Item>
-        the odd arguments <C>arg[2i+1]</C> argument should be a possible value
+        the odd arguments <C>arg[2i+1]</C> should be a possible value
         that can be returned by the function <C>arg[2i]</C>.
     </Item>
 	</List>
