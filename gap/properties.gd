@@ -264,7 +264,7 @@ DeclareAttribute("IndexPeriod", IsSmallSemigroupElt);
 # semigroup and <K>false</K> otherwise. <P/>
 #
 # The size of the full transformation semigroup on an <A>n</A> element set is
-# <M>n^n</M> and so there are only two semigroup in the library that have this
+# <M>n^n</M> and so there are only two semigroups in the library that have this
 # property.
 # <Example><![CDATA[
 # gap> s := SmallSemigroup(1, 1);

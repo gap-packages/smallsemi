@@ -25,8 +25,8 @@ The purpose of the library is to provide one semigroup of every
 `structural type'. The semigroups are represented by their
 multiplication table. Usually, say, for groups, `structural type' means
 'up to isomorphism' which corresponds to relabelling the
-elements. Roughly speaking, transposing the multiplicationable of a
-semigroup does not alter its important structure features either. More
+elements. Roughly speaking, transposing the multiplication table of a
+semigroup does not alter its important structural features either. More
 precisely, the usual description of the structure of a
 semigroup using Green's relations is invariant under these operations.
 So, we consider two semigroups to be of the same structure if they
@@ -135,7 +135,7 @@ the diagonal&gt;pos.gl.gz</F> containing the lengths of these ranges.
 </Row>
 </Table>
 All together the &GAP; library files take just under 22 MB of disk
-space after compression while allowing fast recovering of the
+space after compression while allowing fast recovery of the
 data. The compression rates demonstrated in the table above were achieved
 using <C>gzip</C> with the highest possible compression (-9 switch) as
 well as careful analysis and intensive testing of how best to

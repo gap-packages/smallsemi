@@ -15,10 +15,10 @@ DeclareGlobalFunction("EmptyIteratorOfSmallSemigroups");
 # <ManSection>
 # <Func Name="AllSmallSemigroups" Arg="arg"/>
 # <Description>
-# the number of argument of this function should be odd. The first argument
+# the number of arguments of this function should be odd. The first argument
 # <C>arg[1]</C> should be a positive integer, an enumerator of small semigroups
 # with <Ref Func="IsEnumeratorOfSmallSemigroups"/>, or an iterator of small
-# semigroup with <Ref Func="IsIteratorOfSmallSemigroups"/>.
+# semigroups with <Ref Func="IsIteratorOfSmallSemigroups"/>.
 # <P/>
 #
 # The even arguments <C>arg[2i]</C>, if present, should be functions, and the
@@ -473,7 +473,7 @@ DeclareGlobalFunction("OneSmallSemigroup");
 # <ManSection>
 # <Func Name="PositionsOfSmallSemigroups" Arg="arg"/>
 # <Description>
-# the number of argument of this function should be odd. The first argument
+# the number of arguments of this function should be odd. The first argument
 # <C>arg[1]</C> should be a positive integer or an enumerator with <Ref
 # Func="IsEnumeratorOfSmallSemigroups"/>, the even arguments <C>arg[2i]</C>, if
 # present, should be functions, and the odd arguments <C>arg[2i+1]</C> should
@@ -551,7 +551,7 @@ DeclareGlobalFunction("PositionsOfSmallSemigroups");
 # <P/>
 #
 # If <C>arg[k]</C> is a list of positive integers, then
-# <C>RandomSmallSemigroup</C> returns the a random small semigroup <C>S</C> in
+# <C>RandomSmallSemigroup</C> returns a random small semigroup <C>S</C> in
 # the library with <C>Size(S) in arg[k]</C> and <C>arg[k+2i-1](S)=arg[k+2i]
 # </C> for all <C>i</C>.
 # <P/>
@@ -617,7 +617,7 @@ DeclareAttribute("ArgumentsUsedToCreate", IsEnumeratorOfSmallSemigroups);
 # <Description>
 # returns the second components of the id numbers of the small semigroups in
 # the enumerator of small semigroups <A>enum</A> in a list partitioned
-# according the size of the semigroup.  The same value is returned by using
+# according to the size of the semigroup.  The same value is returned by using
 # <Ref Func="PositionsOfSmallSemigroups"/>.
 # <Example><![CDATA[
 # gap> enum := EnumeratorOfSmallSemigroups([2 .. 4], IsSimpleSemigroup, true);;

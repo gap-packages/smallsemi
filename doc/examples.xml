@@ -280,7 +280,7 @@ the enumerator of all bands of order 8 having 1 Green's
 <M>D</M>-class.
 <P/>
 
-One could try to circumvent the described problem by using a iterator.
+One could try to circumvent the described problem by using an iterator.
 The command
 <Example><![CDATA[
 gap> iter := IteratorOfSmallSemigroups(8, IsCommutativeSemigroup, false);
@@ -348,7 +348,7 @@ false
 <Ref Oper="EquivalenceSmallSemigroup"/> even provides an isomorphism
 or anti-isomorphism to a semigroup from the library. This means one
 can map elements between the semigroups. Remember that an
-isomorphism is returned whenever one exists. This allows to
+isomorphism is returned whenever one exists. This allows one to
 distinguish between structure types up to isomorphism.
 Note though, that no information about subsets - like the set of
 idempotents or a generating set - is precomputed for

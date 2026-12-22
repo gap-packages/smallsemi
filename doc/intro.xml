@@ -60,11 +60,11 @@ the time of writing.
 
 The initial idea for <Package>Smallsemi</Package> was developed out of
 the wish for an extensive number of examples of semigroups of moderate
-size. This lead to the idea of an electronical database. As an
+size. This led to the idea of an electronic database. As an
 existing example the <Package>SmallGroups Library</Package>
 <Cite Key="smallgroups"/> was an inspiration on how such a project could be
 established. Unfortunately the number of semigroups is so much bigger,
-and most of them bare so little structure, that new techniques to store
+and most of them bear so little structure, that new techniques to store
 and handle the semigroups had to be developed. Of course, the
 first step was to actually construct all the semigroups.
 <P/>
@@ -74,10 +74,10 @@ what you need to do to install and optimize <Package>Smallsemi</Package>; see
 Subsections <Ref Subsect="reqs"/> and <Ref Subsect="install"/>.  <P/>
 
 In Chapter <Ref Chap="data"/> we
-explain how the semigroups where obtained, what exactly is stored and
+explain how the semigroups were obtained, what exactly is stored and
 how, and which additional properties have been precomputed.  <P/>
 
-The the types of use <Package>Smallsemi</Package> is intended for and its
+The types of use <Package>Smallsemi</Package> is intended for and its
 limitations are described in Chapter <Ref Chap="examples"/>.
 The extensive examples can be used as a quick-start guide and as something to
 come back to after reading the technical details about available
@@ -236,7 +236,7 @@ As mentioned in Subsection <Ref Subsect="ram"/>, working with <Package>smallsemi
 <Item>start &GAP; with 1 GB of memory (if possible), for example, by typing
 <C>gap -m 1g</C>; or
 </Item>
-<Item>extend the amount memory used by typing <C>return;</C> in the
+<Item>extend the amount of memory used by typing <C>return;</C> in the
 break-loop whenever &GAP; runs out of memory. For example,
 <Log><![CDATA[
 gap> s := SmallSemigroup(8, 183244314);
